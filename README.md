@@ -8,10 +8,9 @@ Klau alles. Oder zerleg alle, die klauen. Ein Horror-Raub für PC, Android-Handy
 
 | Gerät | Datei |
 |---|---|
-| Meta Quest (2, 3, 3S, Pro), ohne PC | [GREIFER-Quest.apk](../../releases/latest/download/GREIFER-Quest.apk) |
-| Android-Handy | [GREIFER-Handy.apk](../../releases/latest/download/GREIFER-Handy.apk) |
-| Windows, auch mit PC-VR | [GREIFER-Windows.zip](../../releases/latest/download/GREIFER-Windows.zip) |
-| Linux | [GREIFER-Linux.zip](../../releases/latest/download/GREIFER-Linux.zip) |
+| Meta Quest (2, 3, 3S, Pro), ohne PC | [GREIFER-Quest.apk](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Quest.apk) |
+| Android-Handy | [GREIFER-Handy.apk](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Handy.apk) |
+| Windows, auch mit PC-VR | [GREIFER-Windows.zip](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Windows.zip) |
 
 Du installierst das Spiel nur einmal. Beim Öffnen schaut es hier nach einer neuen Version, lädt nur die geänderten Dateien und startet damit neu. Abschalten geht unter Einstellungen > Updates.
 
@@ -19,6 +18,6 @@ Du installierst das Spiel nur einmal. Beim Öffnen schaut es hier nach einer neu
 - **Handy:** APK öffnen und die Installation erlauben.
 - **Windows:** ZIP entpacken, `GREIFER.exe` starten. Für PC-VR `GREIFER-VR.bat`.
 
-Die Dateien `update-*.pck`, `basis-*.pck` und `update.json` braucht nur das Spiel selbst.
+Den Ordner `updates` und die Datei `update.json` braucht nur das Spiel selbst.
 
 Gemacht mit [Godot](https://godotengine.org). Woher Sounds und Schriften stammen, steht in [CREDITS.txt](CREDITS.txt).
