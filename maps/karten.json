@@ -1,0 +1,52 @@
+{
+ "villa": {
+  "rev": 1,
+  "f": {
+   "windows": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/villa_1_s3tc.pck",
+    "size": 27456228,
+    "sha": "802a3e6c3bcc51b7cb1afb84267488cac5074d087f8623fe8a662ccd752eaeab"
+   },
+   "linux": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/villa_1_s3tc.pck",
+    "size": 27456228,
+    "sha": "802a3e6c3bcc51b7cb1afb84267488cac5074d087f8623fe8a662ccd752eaeab"
+   },
+   "handy": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/villa_1_etc2.pck",
+    "size": 27456228,
+    "sha": "ed4dba4c557b1bcd5c72d66f6ce0679d9fe79222c9cece01dc8c4a237579ccdb"
+   },
+   "quest": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/villa_1_etc2.pck",
+    "size": 27456228,
+    "sha": "ed4dba4c557b1bcd5c72d66f6ce0679d9fe79222c9cece01dc8c4a237579ccdb"
+   }
+  }
+ },
+ "klinik": {
+  "rev": 1,
+  "f": {
+   "windows": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/klinik_1_s3tc.pck",
+    "size": 24367936,
+    "sha": "f78cafe5fa3da72ca82abcd9257020745dc8d20eefaf246a5e963afa107b6207"
+   },
+   "linux": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/klinik_1_s3tc.pck",
+    "size": 24367936,
+    "sha": "f78cafe5fa3da72ca82abcd9257020745dc8d20eefaf246a5e963afa107b6207"
+   },
+   "handy": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/klinik_1_etc2.pck",
+    "size": 24367936,
+    "sha": "f68d6210ff1a1ab2e09574bfd00fbda6b82b951e665c579066adeb1f573b5498"
+   },
+   "quest": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/klinik_1_etc2.pck",
+    "size": 24367936,
+    "sha": "f68d6210ff1a1ab2e09574bfd00fbda6b82b951e665c579066adeb1f573b5498"
+   }
+  }
+ }
+}
