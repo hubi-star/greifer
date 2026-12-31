@@ -1,6 +1,6 @@
-# GREIFER
+# LOOT OR ROT
 
-Klau alles. Oder zerleg alle, die klauen. Ein Horror-Raub für PC, Android-Handy und VR, gegen Bots oder im Mehrspieler.
+Früher GREIFER. Klau alles. Oder zerleg alle, die klauen. Ein Horror-Raub für PC, Android-Handy und VR, gegen Bots oder im Mehrspieler.
 
 **Achtung, viel Blut.** Abschalten geht unter Einstellungen > Blut.
 
