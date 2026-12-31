@@ -21,3 +21,7 @@ Du installierst das Spiel nur einmal. Beim Öffnen schaut es hier nach einer neu
 Den Ordner `updates` und die Datei `update.json` braucht nur das Spiel selbst.
 
 Gemacht mit [Godot](https://godotengine.org). Woher Sounds und Schriften stammen, steht in [CREDITS.txt](CREDITS.txt).
+
+## Rechte
+
+Das Spiel ist kein Open Source. Alle Rechte vorbehalten. Herunterladen und spielen ist erlaubt, Weiterverbreiten, Verändern und Zerlegen nicht. Ausgenommen sind die fremden Teile aus [CREDITS.txt](CREDITS.txt), für die ihre eigenen Lizenzen gelten.
