@@ -8,15 +8,17 @@ Früher GREIFER. Klau alles. Oder zerleg alle, die klauen. Ein Horror-Raub für 
 
 | Gerät | Datei |
 |---|---|
-| Meta Quest (2, 3, 3S, Pro), ohne PC | [GREIFER-Quest.apk](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Quest.apk) |
-| Android-Handy | [GREIFER-Handy.apk](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Handy.apk) |
-| Windows, auch mit PC-VR | [GREIFER-Windows.zip](https://github.com/hubi-star/greifer/raw/main/apps/GREIFER-Windows.zip) |
+| Meta Quest (2, 3, 3S, Pro), ohne PC | [LOOT-OR-ROT-Quest.apk](https://github.com/hubi-star/greifer/raw/main/apps/LOOT-OR-ROT-Quest.apk) |
+| Android-Handy | [LOOT-OR-ROT-Handy.apk](https://github.com/hubi-star/greifer/raw/main/apps/LOOT-OR-ROT-Handy.apk) |
+| Windows, auch mit PC-VR | [LOOT-OR-ROT-Windows.zip](https://github.com/hubi-star/greifer/raw/main/apps/LOOT-OR-ROT-Windows.zip) |
 
 Du installierst das Spiel nur einmal. Beim Öffnen schaut es hier nach einer neuen Version, lädt nur die geänderten Dateien und startet damit neu. Abschalten geht unter Einstellungen > Updates.
 
 - **Quest:** APK mit SideQuest oder dem Meta Quest Developer Hub installieren. Das Spiel liegt danach unter „Unbekannte Quellen“.
 - **Handy:** APK öffnen und die Installation erlauben.
-- **Windows:** ZIP entpacken, `GREIFER.exe` starten. Für PC-VR `GREIFER-VR.bat`.
+- **Windows:** ZIP entpacken, `LOOT OR ROT.exe` starten. Für PC-VR `LOOT-OR-ROT-VR.bat`.
+
+**Schon installiert?** Am Handy und auf der Quest braucht der Sprachchat einmal die neue App. Einfach über die alte installieren, der Spielstand bleibt.
 
 Den Ordner `updates` und die Datei `update.json` braucht nur das Spiel selbst.
 
