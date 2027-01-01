@@ -73,5 +73,30 @@
     "sha": "b2c5913a0845c614017347331e74673ca97ffb2ea85aa8a8e8abf2767bc9a5cf"
    }
   }
+ },
+ "zug": {
+  "rev": 1,
+  "f": {
+   "windows": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/zug_1_s3tc.pck",
+    "size": 24404256,
+    "sha": "faa33ced138187873a153aa0d78b41f5d5e68d9b9741a55c13ba34984935875a"
+   },
+   "linux": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/zug_1_s3tc.pck",
+    "size": 24404256,
+    "sha": "faa33ced138187873a153aa0d78b41f5d5e68d9b9741a55c13ba34984935875a"
+   },
+   "handy": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/zug_1_etc2.pck",
+    "size": 24404256,
+    "sha": "faa33ced138187873a153aa0d78b41f5d5e68d9b9741a55c13ba34984935875a"
+   },
+   "quest": {
+    "url": "https://raw.githubusercontent.com/hubi-star/greifer/main/maps/zug_1_etc2.pck",
+    "size": 24404256,
+    "sha": "faa33ced138187873a153aa0d78b41f5d5e68d9b9741a55c13ba34984935875a"
+   }
+  }
  }
 }
